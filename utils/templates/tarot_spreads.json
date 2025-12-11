@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "en",
+    "description": "Complete Tarot spreads library used for generating dynamic readings.",
+    "categories": [
+      "love", "career", "manifestation", "self", "shadow", "past_life", "karmic",
+      "decision", "money", "timing", "healing", "spiritual", "general"
+    ]
+  },
+
+  "spreads": {
+    "single_card_daily": {
+      "title": "Daily Single Card",
+      "category": "general",
+      "positions": {
+        "card_1": "Main energy influencing you today."
+      }
+    },
+
+    "three_card_basic": {
+      "title": "Past, Present, Future Spread",
+      "category": "general",
+      "positions": {
+        "card_1": "Past events shaping your current state.",
+        "card_2": "Present situation and dominant influences.",
+        "card_3": "Future trajectory based on current energies."
+      }
+    },
+
+    "three_card_love": {
+      "title": "Love & Relationship Outlook",
+      "category": "love",
+      "positions": {
+        "card_1": "Your feelings & emotional stance.",
+        "card_2": "Their feelings & intentions.",
+        "card_3": "Outcome or next chapter together."
+      }
+    },
+
+    "love_detailed_6": {
+      "title": "Deep Love Energy Spread",
+      "category": "love",
+      "positions": {
+        "card_1": "Your emotional energy.",
+        "card_2": "Your partner/crush's energy.",
+        "card_3": "Emotional compatibility.",
+        "card_4": "Challenges in the connection.",
+        "card_5": "Hidden desires or fears.",
+        "card_6": "Outcome if both follow current path."
+      }
+    },
+
+    "sexual_energy_spread": {
+      "title": "Sexual & Intimate Chemistry Spread",
+      "category": "love",
+      "positions": {
+        "card_1": "Your sexual energy.",
+        "card_2": "Their sexual energy.",
+        "card_3": "Shared chemistry.",
+        "card_4": "Hidden fantasies.",
+        "card_5": "Potential intimacy outcome."
+      }
+    },
+
+    "compatibility_7": {
+      "title": "Comprehensive Relationship Compatibility",
+      "category": "love",
+      "positions": {
+        "card_1": "Emotional compatibility.",
+        "card_2": "Mental compatibility.",
+        "card_3": "Sexual compatibility.",
+        "card_4": "Lifestyle compatibility.",
+        "card_5": "Long-term potential.",
+        "card_6": "Major challenge.",
+        "card_7": "Best advice for relationship success."
+      }
+    },
+
+    "career_5": {
+      "title": "Career Direction Spread",
+      "category": "career",
+      "positions": {
+        "card_1": "Your current professional energy.",
+        "card_2": "Opportunities around you.",
+        "card_3": "Hidden strengths to use.",
+        "card_4": "Challenges or blocks.",
+        "card_5": "Career outcome if path continues."
+      }
+    },
+
+    "career_growth_7": {
+      "title": "Career Growth & Success Spread",
+      "category": "career",
+      "positions": {
+        "card_1": "Current work environment.",
+        "card_2": "Your skill strengths.",
+        "card_3": "Improvement areas.",
+        "card_4": "Financial growth potential.",
+        "card_5": "What action accelerates success.",
+        "card_6": "External influences.",
+        "card_7": "Final outcome."
+      }
+    },
+
+    "money_5": {
+      "title": "Financial Outlook Spread",
+      "category": "money",
+      "positions": {
+        "card_1": "Your money mindset.",
+        "card_2": "Current financial blocks.",
+        "card_3": "Incoming opportunities.",
+        "card_4": "Advice for wealth building.",
+        "card_5": "Future financial trajectory."
+      }
+    },
+
+    "manifestation_6": {
+      "title": "Manifestation Power Spread",
+      "category": "manifestation",
+      "positions": {
+        "card_1": "Your current vibration.",
+        "card_2": "What you truly want.",
+        "card_3": "What blocks your manifestation.",
+        "card_4": "What supports your manifestation.",
+        "card_5": "Action needed to manifest.",
+        "card_6": "Outcome if aligned."
+      }
+    },
+
+    "shadow_work_7": {
+      "title": "Shadow Healing Spread",
+      "category": "shadow",
+      "positions": {
+        "card_1": "Your dominant shadow.",
+        "card_2": "How it formed.",
+        "card_3": "How it affects your life.",
+        "card_4": "What triggers it.",
+        "card_5": "How to heal it.",
+        "card_6": "What you gain after healing.",
+        "card_7": "Higher spiritual lesson."
+      }
+    },
+
+    "past_life_7": {
+      "title": "Past Life Influence Spread",
+      "category": "past_life",
+      "positions": {
+        "card_1": "Your past life identity.",
+        "card_2": "Your past life challenges.",
+        "card_3": "Your past life talents.",
+        "card_4": "Karmic debt carried.",
+        "card_5": "Karmic blessing carried.",
+        "card_6": "How past life affects present.",
+        "card_7": "Purpose of this karmic cycle."
+      }
+    },
+
+    "karmic_relationship_8": {
+      "title": "Karmic or Soulmate Connection Spread",
+      "category": "karmic",
+      "positions": {
+        "card_1": "Nature of your connection.",
+        "card_2": "Past-life bond between you.",
+        "card_3": "Karmic lesson for you.",
+        "card_4": "Karmic lesson for them.",
+        "card_5": "What this relationship awakens in you.",
+        "card_6": "Pain pattern repeating.",
+        "card_7": "Higher purpose of this connection.",
+        "card_8": "Outcome of this soul contract."
+      }
+    },
+
+    "decision_4": {
+      "title": "Decision-Making Clarity Spread",
+      "category": "decision",
+      "positions": {
+        "card_1": "Option A energy.",
+        "card_2": "Option B energy.",
+        "card_3": "Hidden influence.",
+        "card_4": "Best choice for long-term success."
+      }
+    },
+
+    "healing_6": {
+      "title": "Emotional Healing Spread",
+      "category": "healing",
+      "positions": {
+        "card_1": "Core wound.",
+        "card_2": "How it's affecting you.",
+        "card_3": "What needs expression.",
+        "card_4": "What needs release.",
+        "card_5": "Supportive energy.",
+        "card_6": "Healing outcome."
+      }
+    },
+
+    "timing_3": {
+      "title": "Timing Spread",
+      "category": "timing",
+      "positions": {
+        "card_1": "When energy begins.",
+        "card_2": "When momentum peaks.",
+        "card_3": "When final outcome manifests."
+      }
+    },
+
+    "spiritual_path_7": {
+      "title": "Spiritual Awakening Path Spread",
+      "category": "spiritual",
+      "positions": {
+        "card_1": "Your current spiritual state.",
+        "card_2": "What your soul is awakening to.",
+        "card_3": "Your spiritual gift.",
+        "card_4": "Your spiritual block.",
+        "card_5": "Guide/angel message.",
+        "card_6": "Your soul mission.",
+        "card_7": "Outcome of your spiritual journey."
+      }
+    }
+  }
+}

@@ -1,0 +1,741 @@
+{
+  "planetInSign": {
+    "Sun": {
+      "Aries": "Sun in Aries brings fierce ambition, courage, competitiveness, and natural leadership. The native acts quickly, takes initiative, and must learn patience.",
+      "Taurus": "Sun in Taurus gives stability, material focus, endurance, artistic taste, and a grounded personality. These natives build long-term success slowly but surely.",
+      "Gemini": "Sun in Gemini gives quick intelligence, curiosity, communication talent, adaptability, charm, and a dual nature requiring focus.",
+      "Cancer": "Sun in Cancer gives emotional depth, nurturing qualities, strong intuition, love for home, and sensitivity to others.",
+      "Leo": "Sun in Leo is powerful — charisma, creativity, confidence, leadership, pride, ego expression, and royal aura.",
+      "Virgo": "Sun in Virgo gives analytical intelligence, practicality, perfectionism, service mindset, and attention to detail.",
+      "Libra": "Sun in Libra gives diplomacy, charm, fairness, aesthetic balance, partnership focus, and sometimes indecision.",
+      "Scorpio": "Sun in Scorpio gives intense emotions, secrecy, determination, passion, psychic energy, transformation tendencies.",
+      "Sagittarius": "Sun in Sagittarius gives wisdom, optimism, spirituality, love for travel, honesty, and philosophical mind.",
+      "Capricorn": "Sun in Capricorn gives ambition, discipline, practicality, strategic mind, respect for tradition, delayed success.",
+      "Aquarius": "Sun in Aquarius gives originality, humanitarian vision, rebellion, intellect, innovation, and eccentricity.",
+      "Pisces": "Sun in Pisces gives creativity, spirituality, compassion, psychic sensitivity, imagination, and emotional surrender."
+    },
+
+    "Moon": {
+      "Aries": "Moon in Aries gives fiery emotions, quick reactions, passionate desires, impulsiveness, and strong emotional drive.",
+      "Taurus": "Moon in Taurus is exalted — stable emotions, loyalty, sensuality, patience, and love for comfort and possessions.",
+      "Gemini": "Moon in Gemini gives restless emotions, curiosity, mental fluctuations, talkativeness, and communication-based comfort.",
+      "Cancer": "Moon in Cancer — strongest placement — deep intuition, nurturing emotional nature, psychic sensitivity.",
+      "Leo": "Moon in Leo gives proud emotions, need for attention, creativity, loyalty, and dramatic expression.",
+      "Virgo": "Moon in Virgo gives analytical emotional patterns, need for order, nervous sensitivity, health focus.",
+      "Libra": "Moon in Libra gives harmony-seeking emotions, romantic mindset, diplomacy, and artistic taste.",
+      "Scorpio": "Moon in Scorpio is debilitated — intense emotions, secrecy, deep passion, jealousy, transformative emotional life.",
+      "Sagittarius": "Moon in Sagittarius gives inspirational emotions, optimism, exploration, spiritual tendencies.",
+      "Capricorn": "Moon in Capricorn gives emotional discipline, ambition, practicality, difficulty expressing feelings.",
+      "Aquarius": "Moon in Aquarius gives emotional independence, unconventional nature, detachment, humanitarian instincts.",
+      "Pisces": "Moon in Pisces gives dream-like emotions, compassion, psychic tendencies, creativity, and emotional fluidity."
+    },
+
+    "Mercury": {
+      "Aries": "Fast thinking, direct communication, sharp speech, impulsive decisions, argumentative nature.",
+      "Taurus": "Practical thinking, slow but steady decisions, artistic expression, financial intelligence.",
+      "Gemini": "Strongest Mercury — intellectual, witty, versatile, excellent communicator, adaptable mind.",
+      "Cancer": "Emotional thinking, intuitive decisions, memory-based learning, subjective logic.",
+      "Leo": "Dramatic communication, authoritative speech, creative expression, need for recognition.",
+      "Virgo": "Exalted Mercury — analytical brilliance, problem-solving, technical skill, perfectionism.",
+      "Libra": "Balanced thinking, diplomacy, fair judgement, charming communication.",
+      "Scorpio": "Penetrating mind, research ability, investigative thinking, secrecy.",
+      "Sagittarius": "Philosophical thinking, broad mind, blunt speech, love for knowledge.",
+      "Capricorn": "Structured thinking, strategic planning, disciplined communication.",
+      "Aquarius": "Innovative thinking, futuristic ideas, rebellion, unconventional communication.",
+      "Pisces": "Debilitated Mercury — imaginative thinking, intuition, artistic expression, emotional intellect."
+    },
+
+    "Venus": {
+      "Aries": "Passionate love nature, impulsive attraction, strong desire, intense romance.",
+      "Taurus": "Strong Venus — sensual, loyal, romantic, artistic, luxurious tastes, stable partnerships.",
+      "Gemini": "Playful love, flirtatious nature, communication-focused relationships.",
+      "Cancer": "Emotional love, nurturing partner, strong attachment to family and home.",
+      "Leo": "Dramatic love, high expectations, loyalty, generosity, royal affection.",
+      "Virgo": "Reserved affection, practical love, service-based expression, shy in romance.",
+      "Libra": "Own sign — harmonious relationships, charm, beauty, balance, diplomacy.",
+      "Scorpio": "Intense, passionate, magnetic love, obsessive tendencies.",
+      "Sagittarius": "Free-spirited love, adventures, commitment after freedom.",
+      "Capricorn": "Serious lover, long-term relationships, slow emotional opening.",
+      "Aquarius": "Unconventional love, intellectual romances, independence in relationships.",
+      "Pisces": "Exalted Venus — pure love, compassion, creativity, soulmate energy."
+    },
+
+    "Mars": {
+      "Aries": "Own sign — extreme strength, courage, aggression, physical energy, leadership.",
+      "Taurus": "Steady drive, persistence, sensual passion, slow but powerful action.",
+      "Gemini": "Fast mental energy, argumentative, witty aggression, multitasking.",
+      "Cancer": "Debilitated — emotional conflicts, passive aggression, suppressed anger.",
+      "Leo": "Confident action, ambition, determination, strong willpower.",
+      "Virgo": "Technical skill, calculated actions, analytical energy.",
+      "Libra": "Diplomatic action, conflict avoidance, passive aggression.",
+      "Scorpio": "Own sign — intense drive, hidden strength, tremendous endurance.",
+      "Sagittarius": "Adventurous action, athletic energy, philosophical fire.",
+      "Capricorn": "Exalted — disciplined power, unstoppable determination, success through hard work.",
+      "Aquarius": "Unconventional action, rebellious strength, humanitarian drive.",
+      "Pisces": "Emotional action, scattered drive, creativity-guided strength."
+    },
+
+    "Jupiter": {
+      "Aries": "Dynamic wisdom, pioneering spirituality, active growth.",
+      "Taurus": "Material prosperity, financial expansion, stable wisdom.",
+      "Gemini": "Scattered wisdom, curiosity, dual spiritual paths.",
+      "Cancer": "Exalted — highest wisdom, nurturing spirituality, intuitive teaching.",
+      "Leo": "Royal wisdom, leadership, generosity.",
+      "Virgo": "Analytical expansion, health-based wisdom.",
+      "LibphisLibra": "Balanced wisdom, justice, fairness.", 
+      "Scorpio": "Occult wisdom, deep transformation.",
+      "Sagittarius": "Own sign — pure spiritual wisdom, inspiration, dharma.",
+      "Capricorn": "Debilitated — restricted growth, karmic lessons.",
+      "Aquarius": "Unconventional spirituality, humanitarian dharma.",
+      "Pisces": "Own sign — mystical wisdom, ultimate compassion."
+    },
+
+    "Saturn": {
+      "Aries": "Struggle in initiative, delays, karmic lessons.",
+      "Taurus": "Steady discipline, financial responsibility.",
+      "Gemini": "Structured communication, mental discipline.",
+      "Cancer": "Emotional suppression, karmic family lessons.",
+      "Leo": "Authority issues, ego lessons, disciplined leadership.",
+      "Virgo": "Work discipline, health karma, precision.",
+      "Libra": "Exalted — justice, balance, fairness, social authority.",
+      "Scorpio": "Intense karmas, transformation, occult discipline.",
+      "Sagittarius": "Philosophical discipline, wisdom through hardship.",
+      "Capricorn": "Own sign — extreme ambition, discipline, leadership.",
+      "Aquarius": "Own sign — humanitarian authority, innovation karma.",
+      "Pisces": "Spiritual discipline, emotional karma, purifying suffering."
+    }
+  },
+
+  "planetInHouse": {
+    "Sun": {
+      "1": "Sun in the 1st house gives strong self-expression, leadership, confidence, and a desire to shine. The native has a magnetic personality.",
+      "2": "Sun in the 2nd house gives wealth potential, family pride, strong speech, and attachment to values.",
+      "3": "Sun in the 3rd house gives courage, communication talent, short travels, and competitive nature.",
+      "4": "Sun in the 4th house gives strong mother influence, property, real estate gains, and emotional pride.",
+      "5": "Sun in the 5th house gives intelligence, creativity, strong children karma, and romantic charisma.",
+      "6": "Sun in the 6th house gives victory over enemies, service-related success, but digestion issues.",
+      "7": "Sun in the 7th house gives dominant personality in relationships, powerful spouse, public image.",
+      "8": "Sun in the 8th house gives occult mind, transformation, inheritance, sudden events.",
+      "9": "Sun in the 9th house gives luck, spirituality, fame, father’s blessings, and ethics.",
+      "10": "Sun in the 10th house is strongest — career fame, leadership, authority, government success.",
+      "11": "Sun in the 11th house gives large networks, financial gains, and strong social position.",
+      "12": "Sun in the 12th house gives spiritual ego dissolution, foreign settlement, mystical insight."
+    },
+
+    "Moon": {
+      "1": "Moon in the 1st house gives emotional sensitivity, charm, moon-like face, fluctuating moods.",
+      "2": "Moon in the 2nd house gives sweet speech, wealth fluctuations, sensitive family life.",
+      "3": "Moon in the 3rd house gives creative skills, writing talent, and emotional courage.",
+      "4": "Moon in the 4th house — very strong — emotional depth, strong mother connection, home comfort.",
+      "5": "Moon in the 5th house gives creativity, romantic imagination, emotional intelligence.",
+      "6": "Moon in the 6th house gives emotional stress, need for mental discipline, strong service karma.",
+      "7": "Moon in the 7th house gives emotional bonding in marriage, caring spouse, multiple relationships possible.",
+      "8": "Moon in the 8th house gives psychic abilities, emotional intensity, deep karmic transformation.",
+      "9": "Moon in the 9th house gives spiritual emotions, devotional heart, love for travel.",
+      "10": "Moon in the 10th house gives public popularity, fame, emotional expression at work.",
+      "11": "Moon in the 11th house gives fluctuating income, emotional bonding with friends.",
+      "12": "Moon in the 12th house gives strong dreams, psychic sensitivity, emotional isolation."
+    },
+
+    "Mars": {
+      "1": "Mars in the 1st house gives courage, temper, physical energy, athletic ability.",
+      "2": "Mars in the 2nd house gives harsh speech, money struggles, strong family defense.",
+      "3": "Mars in the 3rd house gives bravery, leadership in siblings, strong will.",
+      "4": "Mars in the 4th house gives home conflicts, property gain, real estate courage.",
+      "5": "Mars in the 5th house gives competitive education, aggressive romance, strong children.",
+      "6": "Mars in the 6th house is excellent — victory over enemies, litigation success.",
+      "7": "Mars in the 7th house gives aggressive spouse, passionate marriage, Mangal Dosha.",
+      "8": "Mars in the 8th house gives accidents risk, occult power, sudden transformations.",
+      "9": "Mars in the 9th house gives dynamic spirituality, travel courage, father conflicts.",
+      "10": "Mars in the 10th house gives career domination, engineering talent, police/military success.",
+      "11": "Mars in the 11th house gives high income potential, competitive networking.",
+      "12": "Mars in the 12th house gives hidden anger, sexual intensity, foreign struggles."
+    },
+
+    "Mercury": {
+      "1": "Sharp intellect, youthful personality, communication abilities.",
+      "2": "Skilled speech, financial intelligence, persuasive talk.",
+      "3": "Writing talent, marketing skills, clever thinking.",
+      "4": "Mental peace depends on home, analytical mother.",
+      "5": "Creative intelligence, education talent, humor.",
+      "6": "Logical problem solving, health anxiety.",
+      "7": "Intellectual spouse, business partnerships.",
+      "8": "Research ability, occult studies.",
+      "9": "Philosophical intelligence, teaching skills.",
+      "10": "Career success in communication fields.",
+      "11": "Large friend circle, clever networking.",
+      "12": "Imagination, intuition, subconscious intellect."
+    },
+
+    "Jupiter": {
+      "1": "Wisdom, generosity, spiritual nature.",
+      "2": "Wealth, family harmony, moral values.",
+      "3": "Ethical communication, short travels blessing.",
+      "4": "Peace at home, mother’s blessings.",
+      "5": "Strong education, children luck.",
+      "6": "Service-oriented wisdom, health discipline.",
+      "7": "Ideal spouse, harmonious marriage.",
+      "8": "Occult wisdom, secret blessings.",
+      "9": "Strongest — luck, dharma, blessings.",
+      "10": "Good career, teaching professions.",
+      "11": "Earnings increase, large network.",
+      "12": "Spiritual expansion, salvation tendencies."
+    },
+
+    "Venus": {
+      "1": "Attractive personality, artistic looks.",
+      "2": "Sweet speech, wealth, food pleasures.",
+      "3": "Romantic communication, creative skills.",
+      "4": "Beautiful home, emotional comfort.",
+      "5": "Romance, creativity, children fortune.",
+      "6": "Love struggles, work-life issues.",
+      "7": "Marriage focus, beautiful spouse.",
+      "8": "Sexual intensity, hidden relationships.",
+      "9": "Romantic travel, spiritual love.",
+      "10": "Creative career, fame through beauty.",
+      "11": "Pleasure gains, large social circle.",
+      "12": "Exalted pleasures, foreign romance."
+    },
+
+    "Saturn": {
+      "1": "Serious face, slow growth, discipline.",
+      "2": "Financial delays, family responsibility.",
+      "3": "Disciplined communication, slow courage.",
+      "4": "Home restrictions, karmic mother.",
+      "5": "Education struggles, late children.",
+      "6": "Strong — service, discipline, victory.",
+      "7": "Late marriage, karmic spouse.",
+      "8": "Heavy karmas, transformation.",
+      "9": "Delayed luck, philosophical lessons.",
+      "10": "Career authority, slow success.",
+      "11": "Steady income, older friends.",
+      "12": "Isolation, spiritual discipline."
+    }
+  },
+
+  "ascendantTraits": {
+    "Aries": "Aries rising makes the native bold, dynamic, competitive, courageous, and eager to take action.",
+    "Taurus": "Taurus rising gives stability, beauty, loyalty, sensual nature, patience, and financial insight.",
+    "Gemini": "Gemini rising gives curiosity, intelligence, communication talent, dual personality.",
+    "Cancer": "Cancer rising gives emotional sensitivity, nurturing energy, protective personality.",
+    "Leo": "Leo rising gives charisma, confidence, pride, generosity, leadership.",
+    "Virgo": "Virgo rising gives analytical nature, perfectionism, practical mind, health focus.",
+    "Libra": "Libra rising gives charm, balance, diplomacy, beauty, partnership mindset.",
+    "Scorpio": "Scorpio rising gives intensity, secrecy, magnetism, deep emotions.",
+    "Sagittarius": "Sagittarius rising gives optimism, adventure, spirituality, exploration.",
+    "Capricorn": "Capricorn rising gives ambition, discipline, responsibility, delayed success.",
+    "Aquarius": "Aquarius rising gives uniqueness, innovation, independence, humanitarian ideals.",
+    "Pisces": "Pisces rising gives creativity, spirituality, compassion, dreamy personality."
+  },
+
+  "yogas": {
+    "RajYoga": "Occurs when Kendra (1,4,7,10) and Trikona (1,5,9) lords combine — gives authority, fame, leadership.",
+    "DhanYoga": "Combination of houses 2, 5, 9, 11 lords — brings wealth, prosperity, financial success.",
+    "VipreetRajYoga": "Malefic houses 6, 8, 12 lords placed in each other’s houses bring success after struggle.",
+    "NeechBhangRajYoga": "Cancellation of debilitation — native rises high after initial suffering.",
+    "GajKesariYoga": "Jupiter in Kendra from Moon — gives intelligence, respect, wealth.",
+    "PanchMahapurushYogas": {
+      "Ruchak": "Mars in own/exalted Kendra — gives courage, leadership.",
+      "Bhadra": "Mercury in own/exalted Kendra — gives intellect, business success.",
+      "Hansa": "Jupiter in own/exalted Kendra — gives spirituality, wisdom.",
+      "Malavya": "Venus in own/exalted Kendra — gives beauty, luxury, artistic talent.",
+      "Sasha": "Saturn in own/exalted Kendra — gives authority, long life, discipline."
+    }
+  }, 
+
+  "dosha": {
+    "MangalDosha": {
+      "description": "Mangal (Mars) placed in certain houses (1,4,7,8,12) is traditionally considered Mangal Dosha (Kuja Dosha). It affects marital harmony and energy levels depending on strength, aspects and benefic influences.",
+      "levels": {
+        "Level1": {
+          "criteria": "Mars in 7th house only (mild)",
+          "interpretation": "Challenges in partnership; quick tempers; can be mitigated with goodwill and communication.",
+          "remedies": ["Hanuman Chalisa daily", "Observe Tuesday fast once a week for 40 days", "Wear red coral after expert advice"]
+        },
+        "Level2": {
+          "criteria": "Mars in 1st or 4th house (moderate)",
+          "interpretation": "Strong will and sexual energy; possible marital friction if Mars is afflicted. Energy can be channeled productively.",
+          "remedies": ["Chant Hanuman mantra (Om Anjaneyaya Namah)", "Avoid aggressive speech before marriage", "Charity to the needy (red cloth/cooked food on Tuesdays)"]
+        },
+        "Level3": {
+          "criteria": "Mars in 8th or 12th (high) or multiple malefic aspects",
+          "interpretation": "Hidden conflicts, sudden crises in marriage or intimate life. Strong remedial action advised.",
+          "remedies": ["Perform Mangal Shanti puja", "Recite Mangal mantra with priest guidance", "Consider matching by guna and nakshatra carefully"]
+        },
+        "Level4": {
+          "criteria": "Multiple Mars afflictions + weak benefic support",
+          "interpretation": "High risk of severe marital problems, physical conflict, or legal issues if untreated.",
+          "remedies": ["Professional astrological remedial ceremony (Homa)", "Gemstone only after proper testing", "Family counseling and behavioral therapy recommended"]
+        }
+      },
+      "notes": "Modern practice examines not just house but Mars dignity, aspects, companion planets (Venus/Jupiter), navamsa position and transits. Remedies vary by whole-chart analysis."
+    },
+
+    "KaalSarpDosha": {
+      "description": "Kaal Sarp occurs when all seven traditional planets (Sun–Saturn + Moon) lie between Rahu and Ketu. There are many types depending on Rahu-Ketu axis placement.",
+      "types": {
+        "AnantKaalSarp": "Rahu in Aries / Ketu in Libra axis — spiritual tests; transformative karma.",
+        "KulikKaalSarp": "Rahu in Taurus / Ketu in Scorpio — wealth challenges with intense transformation.",
+        "VishDatta": "Rahu in Gemini / Ketu in Sagittarius — communication-based karma; travel issues.",
+        "Shankhpal": "Rahu in Cancer / Ketu in Capricorn — family and authority struggles.",
+        "VanshKaalSarp": "Rahu in Leo / Ketu in Aquarius — fame & social karma, sudden ups/downs.",
+        "Gandharva": "Rahu in Virgo / Ketu in Pisces — service & healing cycles.",
+        "Padma": "Rahu in Libra / Ketu in Aries — relationship-oriented karmas.",
+        "MahaKaalSarp": "Rahu in Scorpio / Ketu in Taurus — deepest transformative patterns with material lessons.",
+        "RudraKaalSarp": "Rahu in Sagittarius / Ketu in Gemini — spiritual friction and travel disturbances.",
+        "ShankhKaalSarp": "Rahu in Capricorn / Ketu in Cancer — career-family friction.",
+        "Takshak": "Rahu in Aquarius / Ketu in Leo — innovation vs recognition imbalance.",
+        "Karkotak": "Rahu in Pisces / Ketu in Virgo — confusion in service and daily routines."
+      },
+      "interpretation": "Kaal Sarp effects vary; often cause delays, inner restlessness, health cycles and career ups/downs. Remedies include Rudrabhishek, specific mantra recitation, and charity focused on donation of specific items on favourable days.",
+      "commonRemedies": ["Rudrabhishek on Mondays", "Recitation of Mahamrityunjaya or specific Rahu/Ketu mantras", "Donate black sesame, blankets, lamps at pilgrimage places"]
+    },
+
+    "PitraDosha": {
+      "description": "Pitra Dosha indicates ancestral karma or unfulfilled obligations toward ancestors. It often manifests as financial stress, health issues or obstacles in progeny.",
+      "signs": ["Frequent ancestral dreams", "Sudden family crises", "Difficulty in childbearing or legal inheritance issues"],
+      "interpretation": "Pitra Dosha should be handled compassionately with ritual remedies and ethical rectification.",
+      "remedies": ["Tarpan on Amavasya", "Offering sesame seeds & water to ancestors", "Feeding crows & distribution of food on ancestral days", "Charity in name of ancestors"]
+    },
+
+    "NadiDosha": {
+      "description": "Nadi mismatch is a factor in classical Gun Milan (Vedic compatibility). It suggests biological/health and genetic compatibility considerations.",
+      "levels": {
+        "NoNadiMismatch": "Good life-force compatibility; favorable for progeny.",
+        "MinorNadiMismatch": "Possible differences in temperament; manageable.",
+        "MajorNadiMismatch": "Professional advice advised; consider deeper charts and remedies."
+      },
+      "remedies": ["Additional compatibility factors (Mangal, Nadi, Bhakoot) should be weighed; remedies include specific pujas and gradual relationship counseling."]
+    }
+  },
+
+  "remedies": {
+    "generalPrinciples": [
+      "Remedies should be chosen based on whole-chart analysis — one-size-fits-all is risky.",
+      "Start with simple daily practices before ritual interventions.",
+      "Physical remedies (gemstones, yantras) must be prescribed after checking strength and navamsa positions.",
+      "Emphasize ethical acts and charity as primary remedy."
+    ],
+
+    "practicalRemediesList": [
+      "Daily chanting of 'Om' 108 times in the morning for centering.",
+      "Recitation of the Gayatri Mantra for Sun strengthening (for Sun-related issues).",
+      "Hanuman Chalisa weekly or Tuesdays for Mars strength and courage.",
+      "Chanting Moola Mantra of the concerned planetary deity for 40/108 days.",
+      "Donate items related to planet: red clothes/food for Mars, yellow lentils for Jupiter, white rice/dairy for Moon.",
+      "Observe fast on specific weekdays: Monday (Moon), Tuesday (Mars), Wednesday (Mercury), Thursday (Jupiter), Friday (Venus), Saturday (Saturn), Sunday (Sun).",
+      "Practice Surya Namaskar (sun salutations) to improve Sun energy.",
+      "Meditation and breathwork (Pranayama) to stabilize Moon and Mercury influences.",
+      "Service-based remedy: volunteer at shelters to soften Saturn's karmic lessons.",
+      "Perform charity related to education (books, tuition) for Jupiter weaknesses.",
+      "Satsang and service to elders to reduce Pitra Dosha effects.",
+      "Wear sacred ash (vibhuti) or sandalwood tilak for calming Mars/Saturn energies (as per tradition).",
+      "Consult local temple/pujari for specific homa (fire ritual) procedures when severe doshas exist."
+    ],
+
+    "ceremonialRemedies": [
+      "Rudrabhishek (for Saturn and general karmic pacification).",
+      "Navagraha Homa (to pacify planetary ailments by invoking all nine planets).",
+      "Mangal Shanti (to reduce effects of Mangal Dosha).",
+      "Ketu/Rahu Shanti (matsya/shanti rituals focused on nodes).",
+      "Pitru Pooja & Tarpan (for Pitra Dosha remediation).",
+      "Navagraha Shanti along with specific donation (dakshina) on appointed days."
+    ],
+
+    "psychologicalAndLifestyleRemedies": [
+      "Counseling for interpersonal dynamics in the case of Mangal and compatibility challenges.",
+      "Anger management programs and communication training.",
+      "Dietary adjustments to balance doshas: warm foods for Vata/Mars issues, cooling foods for Pitta/Sun issues.",
+      "Regular sleep cycle and circadian hygiene (harmonize Moon energy).",
+      "Journaling and mindful reflection to reduce reactive emotional patterns."
+    ]
+  },
+
+  "gemstones": {
+    "guidelines": {
+      "note": "Gemstone recommendations must be given after whole-chart assessment (including navamsa and dasha). Improper gemstone use can aggravate energies.",
+      "metalRules": "Most planetary rings use gold for Sun/Jupiter, silver/pearl for Moon, and gold with copper for Venus in some traditions. Always consult a professional.",
+      "testing": "Before permanent wearing, perform a 24-hour testing or anointed testing (raksha) to observe effects."
+    },
+
+    "planetStones": {
+      "Sun": {
+        "stone": "Ruby",
+        "metal": "Gold",
+        "day": "Sunday",
+        "finger": "Ring finger (left/right varies by tradition)",
+        "qualities": "Vitality, authority, leadership, improved confidence."
+      },
+      "Moon": {
+        "stone": "Pearl",
+        "metal": "Silver",
+        "day": "Monday",
+        "finger": "Little finger or ring finger",
+        "qualities": "Emotional balance, intuition, calming of mind."
+      },
+      "Mars": {
+        "stone": "Red Coral",
+        "metal": "Gold or Copper",
+        "day": "Tuesday",
+        "finger": "Ring or little finger",
+        "qualities": "Courage, vigor, assertiveness. Use with caution for marital issues (Mangal)."
+      },
+      "Mercury": {
+        "stone": "Emerald",
+        "metal": "Gold with silver mix",
+        "day": "Wednesday",
+        "finger": "Little or ring finger",
+        "qualities": "Intellect, speech, business acumen, improved communication."
+      },
+      "Jupiter": {
+        "stone": "Yellow Sapphire (Pukhraj)",
+        "metal": "Gold",
+        "day": "Thursday",
+        "finger": "Index finger",
+        "qualities": "Wealth, expansion, teaching, luck in dharma."
+      },
+      "Venus": {
+        "stone": "Diamond or White Sapphire (or Opal in some traditions)",
+        "metal": "Gold or platinum",
+        "day": "Friday",
+        "finger": "Ring finger (left/right varies)",
+        "qualities": "Love, beauty, artistic success, comforts."
+      },
+      "Saturn": {
+        "stone": "Blue Sapphire (Neelam)",
+        "metal": "Silver or Iron (rare)",
+        "day": "Saturday",
+        "finger": "Middle finger",
+        "qualities": "Discipline, career focus, protection. Must be prescribed carefully due to strong effects."
+      },
+      "Rahu": {
+        "stone": "Hessonite (Gomed)",
+        "metal": "Silver/Copper",
+        "day": "No fixed day (traditionally Tuesday/Wednesday used)",
+        "finger": "Right hand little finger",
+        "qualities": "Remove malefic node effects, aid sudden gains when appropriate."
+      },
+      "Ketu": {
+        "stone": "Cat's Eye (Lehsunia)",
+        "metal": "Silver/Copper",
+        "day": "No fixed day",
+        "finger": "Right hand little finger",
+        "qualities": "Spiritual protection, separation of illusions, heightened intuition."
+      }
+    },
+
+    "gemstonePrecautions": [
+      "Always verify authenticity (lab certification) before purchase.",
+      "Test for allergic reactions to metal used in mounting.",
+      "Avoid wearing multiple strong gemstones together without analysis.",
+      "Follow ritual purification and mantras as prescribed when starting to wear a new gem.",
+      "If adverse effects arise (sleep disturbance, irritability), remove the gem and seek astrological counsel."
+    ]
+  },
+
+  "advancedYogas": {
+    "ChandraMangalYoga": {
+      "description": "Combination of Moon and Mars creating strong financial and action-oriented energy. Can produce high drive in business but also emotional volatility with finances.",
+      "effects": "Entrepreneurial instincts combined with emotional ambition; possible impulsive investments.",
+      "remedies": ["Financial planning and mediation", "Channel Mars energy into sport/exercise", "Moon calming practices like water rituals"]
+    },
+
+    "NeechBhangRajYogaExpanded": {
+      "description": "When a debilitated planet's debilitation is cancelled by dignity in other charts or by lord relationships, great success can follow after initial hardship.",
+      "criteria": "Debilitated planet receives cancellation via aspect of its dispositor or exaltation of dispositor in navamsa.",
+      "effects": "Rise from hardship to high position; delayed but permanent success.",
+      "remedies": ["Patience", "Use of spiritual disciplines to stabilize energies", "Public service to transform karma"]
+    },
+
+    "DhanaYogaTypes": {
+      "SasaDhana": "Saturn related wealth through discipline and elder connections.",
+      "RaajDhana": "Raj Yoga combined with Dhana houses producing prominent, visible wealth.",
+      "ChandraDhana": "Moon related prosperity via instruments, liquidity and goods.",
+      "GuruDhana": "Jupiter-based expansion: inheritance, teaching, and investments."
+    },
+
+    "PanchMahapurushAdvanced": {
+      "note": "Where Panch Mahapurush yoga forms, native attains specialty based on planet nature; the yoga strength depends on exact house placement and dispositor support.",
+      "examples": {
+        "RuchakaDetails": "Mars-based yoga resulting in military, police or athletic prowess; gives quick reaction and leadership in crises.",
+        "HansaDetails": "Jupiter-based results in scholarship, teaching, spiritual authority; language of compassion and influence."
+      }
+    },
+
+    "SadeSatiAndShaniTransit": {
+      "description": "Sade Sati (approx 7.5 years transit of Saturn over natal Moon) is a period of testing leading to maturity. Effects are highly personal based on natal Saturn and Moon dignity.",
+      "remedies": ["Shani Shanti puja", "Charity on Saturdays", "Consistency in work and humility practices", "Avoid risky financial speculation during peak dasha"]
+    }
+  },
+
+  "combinedInterpretations": {
+    "planetSignHouse": {
+      "Sun": {
+        "Aries": {
+          "general": "Sun in Aries gives a bold, self-driven personality who seeks visibility and desires leadership. The native thrives in competitive situations and prefers taking the initiative.",
+          "houseImpact": {
+            "1": "With Sun in Aries in the 1st house, the native becomes extremely dynamic, courageous and confident. Leadership roles come naturally, and career success is driven by personal initiative.",
+            "2": "In the 2nd house, Sun in Aries brings financial independence, strong family pride, and bold expression. The native speaks with authority and may accumulate wealth through self-earned efforts.",
+            "3": "In the 3rd house, Sun in Aries gives exceptional communication skills, writing talent, courage, and competitive nature in sibling relationships.",
+            "4": "In the 4th house, Sun in Aries strengthens emotional confidence, but can create ego clashes at home. Real estate and vehicles benefit the native.",
+            "5": "In the 5th house, Sun in Aries enhances creativity, romantic passion, intelligence, and strong will regarding children.",
+            "6": "Sun in Aries in the 6th house gives the native victory over enemies, competitive strength, and professional dominance.",
+            "7": "In the 7th house, the native attracts bold and assertive partners. Marital life may have ego clashes unless balanced.",
+            "8": "In the 8th house, Sun in Aries gives transformative energy, occult interests, and sudden rise/fall cycles.",
+            "9": "In the 9th house, Sun in Aries gives spiritual boldness, philosophical courage, and travel-based success.",
+            "10": "One of the strongest placements — Sun in Aries in the 10th gives fame, authority, government support, and leadership.",
+            "11": "In the 11th house, Sun in Aries gives huge gains, powerful network, and desires for large goals.",
+            "12": "In the 12th house, Sun in Aries gives spiritual courage, strong individuality, and foreign opportunities."
+          }
+        },
+
+        "Taurus": {
+          "general": "Sun in Taurus gives stability, sensuality, loyalty, and a grounded personality. The native approaches life steadily and seeks long-term success.",
+          "houseImpact": {
+            "1": "Sun in Taurus in the 1st house gives a magnetic, stable personality, attractive appearance, and patient leadership style.",
+            "2": "In the 2nd house, it brings excellent financial stability, love for comfort, and strong family values.",
+            "3": "In the 3rd house, Sun in Taurus gives artistic communication, writing talent, and business-oriented thinking.",
+            "4": "In the 4th house, this placement gives a beautiful home, strong maternal influence, and love for peace.",
+            "5": "In the 5th house, Sun in Taurus enhances creativity, love affairs, luxury, and talent in music/arts.",
+            "6": "In the 6th house, it gives steady work ethic, practical thinking, and determination to overcome obstacles.",
+            "7": "In the 7th house, the native is loyal in marriage but expects stability and commitment from the partner.",
+            "8": "In the 8th house, financial secrets, inheritance luck, and deep sensuality dominate life.",
+            "9": "In the 9th house, Sun in Taurus gives spiritual discipline, traditional values, and higher education focus.",
+            "10": "In the 10th house, it brings financial achievements, business success, and stable career growth.",
+            "11": "In the 11th house, gains come slowly but steadily; networking improves wealth.",
+            "12": "In the 12th house, luxury in foreign lands, spiritual comforts, and emotional withdrawal appear."
+          }
+        }
+      },
+
+      "Moon": {
+        "Cancer": {
+          "general": "Moon in Cancer (its own sign) gives deep emotional intelligence, nurturing personality, strong intuition, and connection to home and family.",
+          "houseImpact": {
+            "1": "In the 1st house, Moon in Cancer gives a soft appearance, strong intuition, emotional sensitivity, and a caring nature.",
+            "2": "In the 2nd house, it gives sweet speech, fluctuating wealth, emotional attachment to family.",
+            "3": "In the 3rd house, it gives creative writing, emotional communication, and strong imagination.",
+            "4": "Moon in Cancer in 4th house is extremely strong — emotional security, good home, mother’s blessing.",
+            "5": "In the 5th, it gives romantic imagination, strong creativity, and sensitive children.",
+            "6": "In the 6th, emotional stress affects health; the native must avoid overthinking.",
+            "7": "In the 7th, emotional bonding becomes marriage foundation; spouse may be nurturing.",
+            "8": "In the 8th, it gives psychic gifts, emotional storms, deep karmic lessons.",
+            "9": "In the 9th, devotional feelings, spiritual seeking, religious inclination",
+            "10": "In the 10th, public fame, emotional expression at work.",
+            "11": "In the 11th, gains depend on mood cycles, emotional fulfillment from social circles.",
+            "12": "In the 12th, strong dreams, sensitivity, spiritual fantasy."
+          }
+        }
+      }
+    }
+  },
+
+  "planetaryAspects": {
+    "SunMoon": "Harmony or conflict between ego (Sun) and emotions (Moon). Harmonious aspects give stability; harsh aspects create inner tension.",
+    "SunMars": "Gives courage, ambition, drive; harsh aspects create anger issues or impulsive actions.",
+    "SunSaturn": "Indicates karmic lessons with authority; obstacles transform into success later.",
+    "MoonMars": "Gives emotional volatility but passionate energy. Good for leadership, risky for relationships.",
+    "MoonSaturn": "Emotional suppression; childhood responsibilities; deep maturity.",
+    "MoonRahu": "Emotional confusion, illusions, psychic disturbances.",
+    "MoonKetu": "Detachment, spiritual tendencies, past-life emotional karma.",
+    "MercurySaturn": "Serious thinking, mental discipline, sometimes pessimistic thinking.",
+    "VenusMars": "High sexual energy, passionate love, intense relationships.",
+    "VenusSaturn": "Complicated love life, delayed marriage, karmic bonds.",
+    "MarsSaturn": "Conflict between action and restriction, powerful but frustrating energy.",
+    "JupiterSaturn": "Balance of wisdom and discipline — great for long-term achievements."
+  },
+
+  "lifeThemes": {
+    "career": [
+      "This chart indicates leadership energy in professional life, especially when Sun or Mars dominate.",
+      "Jupiter influence suggests teaching, advising, or spiritual fields.",
+      "Saturn dominance gives structured, disciplined career with slow but stable rise."
+    ],
+    "personality": [
+      "You carry a strong identity shaped by Sun and Ascendant interactions.",
+      "Moon influence shows emotional intelligence and intuitive depth.",
+      "Mercury influence enhances communication and mental agility."
+    ],
+    "emotions": [
+      "Emotional life is shaped by Moon’s dignity and aspects.",
+      "Strong Moon gives nurturing personality; weak Moon gives insecurity needing healing.",
+      "Water signs make emotions deep; fire signs make them expressive."
+    ],
+    "love": [
+      "Venus/Moon give insight into romantic nature.",
+      "Fire Venus gives passion; water Venus gives emotional bonding; earth Venus prefers stability.",
+      "Challenging Venus–Saturn/Mars aspects may delay or complicate marriage."
+    ],
+    "health": [
+      "Mars and Saturn indicate physical strength vs chronic stress.",
+      "Weak Moon causes anxiety and digestive issues.",
+      "Weak Sun affects vitality; strong Sun gives immunity."
+    ],
+    "finance": [
+      "2nd & 11th house planets determine wealth patterns.",
+      "Strong Jupiter gives expansion; strong Saturn gives steady savings.",
+      "Rahu influences sudden ups/downs."
+    ],
+    "karmicLessons": [
+      "Saturn shows karmic duties from past lives.",
+      "Rahu shows obsessive desires; Ketu shows detachment zones.",
+      "8th/12th house placements indicate karmic purification."
+    ]
+  },
+
+  "transits": {
+    "saturnReturn": "Saturn Return (around age 28–30) is a maturity phase where life responsibilities increase. This period tests career, discipline, relationships, and spiritual growth.",
+    "jupiterTransit": "Jupiter transit enhances growth, learning, luck, and expansion in the house it occupies.",
+    "rahuKetuShift": "Rahu–Ketu shift creates sudden changes, new desires, past-life karmic triggers, and psychological transformation."
+  },
+  
+  "finalInterpretations": {
+    "corePersonality": [
+      "You are shaped strongly by the balance of your Sun, Moon, and Ascendant energies. This creates a personality that is both unique and dynamic. You possess an inner blueprint that guides you toward your inherent strengths and lessons.",
+      "Your chart shows a blend of expressive and introspective energies. This means you often switch between action and contemplation, making you adaptable yet thoughtful.",
+      "You carry strong individuality, and your presence leaves a lasting impression on others. People see you as someone with purpose, depth, and personal direction."
+    ],
+
+    "emotionalNature": [
+      "Your emotional world is influenced greatly by the Moon’s placement and aspects. You feel deeply, think intuitively, and respond sensitively to your surroundings.",
+      "You require emotional security and connection in relationships. When your emotional needs are met, your creativity and intuition operate at full strength.",
+      "At times, emotional fluctuations may create inner conflict, but they also give you exceptional emotional intelligence."
+    ],
+
+    "careerLifePurpose": [
+      "Your chart indicates that your ideal career involves fulfilling your deeper purpose, not just earning money.",
+      "You excel when you take charge, show initiative, or work in roles that require creativity and analysis.",
+      "Strong karmic patterns indicate leadership or teaching roles where your wisdom and experience matter greatly.",
+      "When planetary energies align, you achieve major breakthroughs in your chosen field."
+    ],
+
+    "loveRelationships": [
+      "Relationships are central to your emotional evolution. You seek emotional depth, loyalty, and mutual respect.",
+      "Your Venus position indicates that you prefer stable, meaningful partnerships where communication and emotional connection thrive.",
+      "Challenges in love arise when emotional patterns from past relationships resurface — but these patterns also guide you toward healing and growth.",
+      "You attract partners who reflect your inner emotional and karmic lessons."
+    ],
+
+    "healthWellness": [
+      "Your physical vitality is shaped by the Sun’s strength. When the Sun is well placed, it grants stamina, energy, and strong immunity.",
+      "Moon placement influences emotional health and digestion. Stress or sensitive emotions directly impact well-being.",
+      "Saturn’s influence indicates areas requiring discipline, long-term health focus, and lifestyle balance."
+    ],
+
+    "financialProfile": [
+      "Wealth patterns in your chart are influenced by the 2nd and 11th house placements.",
+      "A strong Jupiter brings abundance, prosperity, and long-term financial stability.",
+      "Rahu may create sudden gains or losses, making financial caution important.",
+      "Overall financial growth becomes stable when you make disciplined and long-term plans."
+    ]
+  },
+
+  "karmicBlueprint": {
+    "pastLife": [
+      "Your chart indicates past-life lessons related to emotional independence and self-worth. These themes reappear strongly in this life for resolution.",
+      "Ketu’s placement shows that you previously mastered certain spiritual or intellectual abilities, which now come naturally to you.",
+      "Rahu reveals desires unfulfilled from past incarnations — these desires now guide your destiny and emotional evolution."
+    ],
+    "soulPurpose": [
+      "Your soul’s purpose involves developing emotional wisdom and inner balance.",
+      "Your chart urges you to follow a path that brings personal fulfillment rather than comparison or competition.",
+      "By understanding your strengths and aligning with your authentic nature, you achieve extraordinary growth and karmic progress."
+    ]
+  },
+
+  "dasha": {
+    "sunDasha": {
+      "positive": "Sun Mahadasha brings career rise, authority, recognition, and self-confidence. You may experience ideological clarity and leadership opportunities.",
+      "negative": "Ego conflicts, pressure, and overwork may appear if Sun is weak.",
+      "advice": "Focus on discipline, health, clarity in goals, and humility in interactions."
+    },
+    "moonDasha": {
+      "positive": "Moon Mahadasha enhances emotional healing, intuition, family happiness, and creativity.",
+      "negative": "Mood swings or emotional dependency may arise.",
+      "advice": "Practice grounding and strengthen emotional boundaries."
+    },
+    "marsDasha": {
+      "positive": "Mars Mahadasha gives courage, drive, physical energy, career breakthroughs, and competitive success.",
+      "negative": "Aggression, accidents, impulsive decisions.",
+      "advice": "Channel energy into constructive goals; avoid arguments."
+    },
+    "rahuDasha": {
+      "positive": "Rahu Mahadasha gives ambition, foreign opportunities, sudden success, unconventional growth.",
+      "negative": "Anxiety, illusions, unstable decisions.",
+      "advice": "Stay grounded, avoid shortcuts, seek clarity."
+    },
+    "ketuDasha": {
+      "positive": "Ketu Mahadasha accelerates spiritual growth, detachment, inner healing, and intuition.",
+      "negative": "Confusion, isolation, emotional distance.",
+      "advice": "Practice meditation and avoid escapism."
+    },
+    "jupiterDasha": {
+      "positive": "Jupiter Mahadasha brings wisdom, prosperity, education, spiritual blessings, marriage harmony.",
+      "negative": "Overgenerosity may cause losses.",
+      "advice": "Expand with discipline; avoid blind trust."
+    },
+    "saturnDasha": {
+      "positive": "Saturn Mahadasha rewards hard work, gives structure and long-term gains.",
+      "negative": "Delays, discipline tests, emotional heaviness.",
+      "advice": "Stay patient, consistent, and service-oriented."
+    }
+  },
+
+  "antardashaTemplates": {
+    "general": [
+      "Antardasha modifies the main Mahadasha results, bringing subtler changes.",
+      "Benefic combinations create opportunities; malefic combinations bring karmic lessons."
+    ],
+    "combinations": {
+      "SunInMoon": "Boosts creativity, emotional clarity, and public visibility.",
+      "MoonInSun": "Enhances emotional leadership, brings family duties.",
+      "MarsInSaturn": "Creates intense pressure but transforms discipline into success.",
+      "SaturnInMars": "Teaches patience; delays give strong long-term rewards.",
+      "JupiterInVenus": "Strengthens love life, finances, and emotional harmony."
+    }
+  },
+
+  "reportAssembly": {
+    "introduction": [
+      "This report is a detailed interpretation of your birth chart. It explores your inner nature, life purpose, emotional patterns, professional strengths, and karmic lessons.",
+      "Your kundli reveals your energetic blueprint — a unique combination of planetary influences that shape your destiny."
+    ],
+
+    "structure": [
+      "Section 1 — Core Personality (Sun, Ascendant, Moon)",
+      "Section 2 — Emotional Nature",
+      "Section 3 — Career & Life Purpose",
+      "Section 4 — Love & Relationship Blueprint",
+      "Section 5 — Health & Wellness",
+      "Section 6 — Financial Patterns",
+      "Section 7 — Karmic Lessons",
+      "Section 8 — Remedies & Healing Practices"
+    ],
+
+    "closingNotes": [
+      "This kundli reflects your potential — not limitations. You possess full freedom to shape your reality.",
+      "Planetary energies guide you, but conscious actions determine your destiny.",
+      "Follow the remedies and strengths highlighted in this report to align deeply with your highest path."
+    ]
+  },
+
+  "summaryTemplates": {
+    "highlights": [
+      "Your strongest planetary energy is: {planet}.",
+      "Your emotional energy is shaped by: {moonSign}.",
+      "Your life purpose resonates with: {sunSign}.",
+      "Your karmic path is guided by Rahu in: {rahuSign}.",
+      "Your spiritual lessons come from Ketu in: {ketuSign}."
+    ],
+    "positiveTraits": [
+      "Strengths: leadership, intuition, creativity, resilience.",
+      "You possess strong ability to overcome challenges.",
+      "Your natural talents help you succeed in areas related to communication, healing, and leadership."
+    ],
+    "challenges": [
+      "Your main challenges include emotional boundaries, overthinking, and self-doubt.",
+      "Facing these challenges transforms your soul and accelerates your growth."
+    ]
+  }
+}
+

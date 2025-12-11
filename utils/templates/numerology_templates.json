@@ -1,0 +1,110 @@
+{
+  "1": {
+    "title": "Life Path 1 — The Pioneer",
+    "description": "You possess strong leadership energy, originality, and the drive to create your own path. You dislike being controlled and excel when given independence. Your purpose is to innovate and inspire.",
+    "strengths": ["Leadership", "Independence", "Creativity", "Willpower"],
+    "weaknesses": ["Stubbornness", "Ego conflicts", "Impatience"],
+    "career": ["Entrepreneurship", "Management roles", "Politics", "Innovation-based careers"],
+    "love": "You seek a partner who respects your individuality and supports your ambitions. Emotional compatibility improves when you balance dominance with emotional openness.",
+    "remedies": ["Practice humility", "Daily grounding rituals", "Focus on teamwork"]
+  },
+  "2": {
+    "title": "Life Path 2 — The Diplomat",
+    "description": "You are cooperative, sensitive, and emotionally intuitive. You excel in partnerships and create harmony wherever you go.",
+    "strengths": ["Empathy", "Teamwork", "Patience", "Diplomacy"],
+    "weaknesses": ["Overthinking", "Emotional dependency", "Avoiding confrontation"],
+    "career": ["Counseling", "Social services", "Arts", "Healing professions"],
+    "love": "You thrive in emotionally nurturing and balanced relationships. You give deeply, but must avoid people-pleasing.",
+    "remedies": ["Strengthen boundaries", "Meditation for emotional control"]
+  },
+  "3": {
+    "title": "Life Path 3 — The Creator",
+    "description": "You are expressive, artistic, and optimistic. Communication is your gift, and you uplift others with creativity and humor.",
+    "strengths": ["Creativity", "Charisma", "Communication"],
+    "weaknesses": ["Scattered focus", "Mood swings"],
+    "career": ["Entertainment", "Writing", "Design", "Public speaking"],
+    "love": "Light-hearted relationships suit you, but long-term bonds require emotional maturity.",
+    "remedies": ["Routine building", "Creative expression meditation"]
+  },
+
+  "4": {
+    "title": "Life Path 4 — The Builder",
+    "description": "You are practical, disciplined, and reliable. You bring structure and stability wherever you go.",
+    "strengths": ["Hard work", "Logic", "Consistency"],
+    "weaknesses": ["Rigidity", "Over-seriousness"],
+    "career": ["Engineering", "Finance", "Architecture", "Administration"],
+    "love": "You value loyalty and long-term security. Emotional expression is needed for deeper connection.",
+    "remedies": ["Flexibility practice", "Breathing exercises"]
+  },
+
+  "5": {
+    "title": "Life Path 5 — The Freedom Seeker",
+    "description": "Adventure flows through your veins. You embrace change and explore the world with curiosity.",
+    "strengths": ["Adaptability", "Curiosity", "Communication"],
+    "weaknesses": ["Restlessness", "Inconsistency"],
+    "career": ["Travel", "Media", "Sales", "Marketing"],
+    "love": "You attract excitement in love, but must learn stability for long-term harmony.",
+    "remedies": ["Grounding exercises", "Daily routines"]
+  },
+
+  "6": {
+    "title": "Life Path 6 — The Nurturer",
+    "description": "You embody responsibility, compassion, and service. You naturally heal the people around you.",
+    "strengths": ["Loyalty", "Responsibility", "Nurturing nature"],
+    "weaknesses": ["Over-sacrifice", "Controlling tendencies"],
+    "career": ["Teaching", "Healthcare", "Counseling"],
+    "love": "You seek soulful, family-oriented partnerships.",
+    "remedies": ["Self-care routines", "Letting go meditation"]
+  },
+
+  "7": {
+    "title": "Life Path 7 — The Seeker",
+    "description": "You are analytical, spiritual, and introspective. You seek truth and wisdom beyond the material world.",
+    "strengths": ["Intuition", "Analysis", "Wisdom"],
+    "weaknesses": ["Isolation", "Overthinking"],
+    "career": ["Research", "Science", "Spiritual fields"],
+    "love": "You connect deeply when trust is built.",
+    "remedies": ["Open communication", "Nature walks"]
+  },
+
+  "8": {
+    "title": "Life Path 8 — The Executive",
+    "description": "You are powerful, ambitious, and success-driven. You manifest wealth through discipline and strategy.",
+    "strengths": ["Leadership", "Business acumen", "Strength"],
+    "weaknesses": ["Workaholism", "Dominance"],
+    "career": ["Business", "Finance", "Law", "Leadership roles"],
+    "love": "You value loyalty and stability, but must give emotional presence.",
+    "remedies": ["Financial charity", "Heart chakra healing"]
+  },
+
+  "9": {
+    "title": "Life Path 9 — The Humanitarian",
+    "description": "You are compassionate, wise, and soulful. You feel responsible for the world and seek to uplift others.",
+    "strengths": ["Empathy", "Creativity", "Vision"],
+    "weaknesses": ["Overgiving", "Emotional burnout"],
+    "career": ["Arts", "Non-profit", "Teaching", "Healing"],
+    "love": "You love deeply and spiritually.",
+    "remedies": ["Emotional boundaries", "Charitable work with balance"]
+  },
+
+  "11": {
+    "title": "Master Number 11 — The Visionary",
+    "description": "A spiritual illuminator with heightened intuition, sensitivity, and psychic abilities.",
+    "strengths": ["Intuition", "Spiritual leadership"],
+    "weaknesses": ["Anxiety", "Energy overload"]
+  },
+
+  "22": {
+    "title": "Master Number 22 — The Master Builder",
+    "description": "A visionary manifestor capable of building large-scale dreams.",
+    "strengths": ["Execution", "Stability"],
+    "weaknesses": ["Pressure", "Over-responsibility"]
+  },
+
+  "33": {
+    "title": "Master Number 33 — The Teacher",
+    "description": "Spiritually advanced soul devoted to healing humanity.",
+    "strengths": ["Compassion", "Teaching ability"],
+    "weaknesses": ["Self-sacrifice"]
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "cards": {
+    "0 The Fool": {
+      "keywords": ["Beginnings","Innocence","Leap of faith","Potential"],
+      "upright": "A fresh start, trust in the unknown, spontaneous energy and the invitation to begin a new journey.",
+      "reversed": "Recklessness or hesitation — poor planning, naïveté, or a need to look before you leap.",
+      "love": "New romantic possibilities; open-minded approach. Reversed warns of impulsive choices.",
+      "career": "Take creative risks; embrace an unconventional path. Reversed: avoid careless decisions.",
+      "health": "Vitality and fresh energy; start new health routines. Reversed: heed safety and moderation.",
+      "spiritual": "Beginner's mind — openness to mystery and personal transformation.",
+      "advice": "Trust your inner call but bring a small plan. Use curiosity as your compass.",
+      "symbolism": "Cliff, dog, white rose — innocence, instinct, spiritual purity and the leap into the unknown."
+    },
+    "I The Magician": {
+      "keywords": ["Manifestation","Skill","Focus","Resourcefulness"],
+      "upright": "You have the tools to manifest — focused intention, skillful action, channeling will into results.",
+      "reversed": "Scattered energy, manipulation, or untapped potential blocked by fear or deceit.",
+      "love": "Attraction through charisma and presence; use clarity, not trickery. Reversed: beware manipulation.",
+      "career": "Strong ability to execute projects and influence outcomes. Reversed: avoid shortcuts.",
+      "health": "Harness energy for healing practices. Reversed: inconsistent routines undermine progress.",
+      "spiritual": "Power to transform inner reality through concentrated practice.",
+      "advice": "Align intention with action. Focus on what you can control and start there.",
+      "symbolism": "Tools on the table (wand, cup, sword, pentacle) — mastery of the four elements and will."
+    },
+    "II The High Priestess": {
+      "keywords": ["Intuition","Mystery","Inner voice","Secrets"],
+      "upright": "Deep intuition, hidden knowledge, receptive awareness; trust inner guidance.",
+      "reversed": "Disconnected from intuition, surface-level thinking, secrets revealed or misunderstood.",
+      "love": "Emotional depth and quiet understanding; respect inner rhythms. Reversed: secrets may hurt trust.",
+      "career": "Research, subtlety, and listening serve you; avoid hasty public moves.",
+      "health": "Pay attention to subtle signals of the body and dream messages.",
+      "spiritual": "Mystical receptivity; time for silent practices and inner study.",
+      "advice": "Be still and listen. Not everything must be spoken — let wisdom unfold.",
+      "symbolism": "Veil, moon, scroll — boundary between seen and unseen; sacred feminine wisdom."
+    },
+    "III The Empress": {
+      "keywords": ["Abundance","Nurture","Creativity","Fertility"],
+      "upright": "Fertility in projects and relationships, nurturing presence, creativity, and material comfort.",
+      "reversed": "Smothering, creative blocks, neglect of self-care, or over-dependence on possessions.",
+      "love": "Deeply caring, sensual relationships; domestic harmony. Reversed: attachments or codependency.",
+      "career": "Creative projects flourish; strong product/brand energy. Reversed: lack of boundaries at work.",
+      "health": "Good vitality when you nurture body and rest; avoid overindulgence.",
+      "spiritual": "Nature-based spirituality, embodied compassion and receptivity.",
+      "advice": "Nurture what you want to grow — yourself included. Slow care yields lasting fruit.",
+      "symbolism": "Wheat, throne, Venus — mothering, abundance, and the natural world."
+    },
+    "IV The Emperor": {
+      "keywords": ["Authority","Structure","Leadership","Stability"],
+      "upright": "Order, responsibility, reliable leadership, strategic planning and protective strength.",
+      "reversed": "Domineering behavior, rigidity, misuse of power, or insecure control.",
+      "love": "Dependable partner energy; seek mature commitment. Reversed: power struggles in relationship.",
+      "career": "Strong organizational skills; success through discipline and clear systems.",
+      "health": "Stability through routine, structure, and boundaries.",
+      "spiritual": "Grounded authority — integrate practice with everyday life.",
+      "advice": "Lead with integrity. Build structures that free you, not ones that confine others.",
+      "symbolism": "Ram-headed throne, armor — patriarchal strength, order, and earthly power."
+    },
+    "V The Hierophant": {
+      "keywords": ["Tradition","Teaching","Ritual","Guidance"],
+      "upright": "Conventional wisdom, spiritual teaching, mentorship, and rites of passage.",
+      "reversed": "Questioning dogma, breaking from tradition, or mismatched mentorship.",
+      "love": "Traditional commitments, marriage energy, shared values. Reversed: nonconformity in relationships.",
+      "career": "Institutions, education, apprenticeship — benefit from formal structures.",
+      "health": "Benefit from established healing systems and proven routines.",
+      "spiritual": "Seek a teacher or a tradition that resonates; ritual brings meaning.",
+      "advice": "Respect lineage but test teachings with your own experience.",
+      "symbolism": "Crossed keys, pillars — institutional wisdom and sacred law."
+    },
+    "VI The Lovers": {
+      "keywords": ["Partnership","Choice","Union","Values"],
+      "upright": "Heart-centered union, meaningful choice aligned with values, deep attraction and harmony.",
+      "reversed": "Misalignment of values, temptation, indecision, or unhealthy attraction.",
+      "love": "Strong soulmate or pivotal romantic choice; honest vulnerability deepens bond.",
+      "career": "Partnerships or collaborations that reflect shared ethics work best.",
+      "health": "Balance body and mind; partnership supports healing. Reversed: codependency harms wellbeing.",
+      "spiritual": "Integration of inner opposites; soul-level choice supporting growth.",
+      "advice": "Choose from the heart and be honest about what you truly value.",
+      "symbolism": "Angel, tree, figures — sacred union and moral choice."
+    },
+    "VII The Chariot": {
+      "keywords": ["Willpower","Victory","Focus","Drive"],
+      "upright": "Triumphant forward motion, disciplined focus, harnessing opposing forces to advance.",
+      "reversed": "Loss of control, scattered direction, or aggression without cause.",
+      "love": "Drive to move relationship forward; shared mission works well. Reversed: pushiness.",
+      "career": "Ambition and visible progress; leadership through disciplined action.",
+      "health": "Physical momentum, recovery, benefit from disciplined training.",
+      "spiritual": "Integration of inner polarities to move forward on the path.",
+      "advice": "Set a clear intention and channel energy; keep steering, don't let ego steer alone.",
+      "symbolism": "Sphinxes, chariot — mastery of will and direction."
+    },
+    "VIII Strength": {
+      "keywords": ["Courage","Compassion","Inner strength","Taming"],
+      "upright": "Gentle power, inner courage, compassionate resilience and emotional mastery.",
+      "reversed": "Self-doubt, weakness, or misuse of power; avoid brute force.",
+      "love": "Patient love heals; soft strength supports long-term commitment.",
+      "career": "Perseverance and calm confidence secure success.",
+      "health": "Recovery through steady care and compassionate self-discipline.",
+      "spiritual": "Taming the lower self with compassion and mindful discipline.",
+      "advice": "Face fears with gentleness; strength is shown by kindness, not force.",
+      "symbolism": "Lion, infinity sign — primal energy balanced by higher will."
+    },
+    "IX The Hermit": {
+      "keywords": ["Solitude","Wisdom","Introspection","Guidance"],
+      "upright": "Introspective withdrawal to seek inner truth, wise counsel, and focused study.",
+      "reversed": "Isolation, social withdrawal that harms, or refusing help when needed.",
+      "love": "A period of reflection for the relationship; time alone may clarify feelings.",
+      "career": "Research, mentoring, or solitary work suits you now.",
+      "health": "Rest and introspection support mental health; avoid loneliness traps.",
+      "spiritual": "Deep inner work and solitary practices yield insight.",
+      "advice": "Turn inward for answers; carry a lantern of honest self-inquiry.",
+      "symbolism": "Lantern, cloak — inner light, seeker on a mountain."
+    },
+    "X Wheel of Fortune": {
+      "keywords": ["Cycles","Fate","Change","Turning point"],
+      "upright": "Karmic shift, opportunity through cycles, unexpected fortune or change of tide.",
+      "reversed": "Resisting change, temporary setback, or bad timing; cycles still move.",
+      "love": "A turning point in relationship karma — sudden meetings or changes.",
+      "career": "Luck enters the arena; seize opportunities but be adaptable.",
+      "health": "Cycle of recovery or relapse — watch trends and act accordingly.",
+      "spiritual": "Understanding cycles of life; surrender to the larger wheel.",
+      "advice": "Ride the wave; prepare for shifts and make the most of timing.",
+      "symbolism": "Wheel, creatures — destiny’s rotation, karmic patterns."
+    },
+    "XI Justice": {
+      "keywords": ["Fairness","Truth","Cause & Effect","Balance"],
+      "upright": "Karmic balance, legal matters resolved fairly, clarity and accountability.",
+      "reversed": "Injustice, bias, evasion of responsibility, or unfair outcomes.",
+      "love": "Honesty in relationships; legal unions or contracts may be significant.",
+      "career": "Contracts, HR decisions, or ethical choices demand attention.",
+      "health": "Balance through diet and fair treatment; avoid extremes.",
+      "spiritual": "Karma returns — align with truth and integrity.",
+      "advice": "Act with fairness; speak truth and honor obligations.",
+      "symbolism": "Scales, sword — impartial judgment and moral law."
+    },
+    "XII The Hanged Man": {
+      "keywords": ["Surrender","Perspective","Pause","Release"],
+      "upright": "Voluntary pause, new perspective through surrender, sacrifice that leads to clarity.",
+      "reversed": "Stuckness, refusal to release, martyrdom, or needless delay.",
+      "love": "A pause in relationship to gain clarity; letting go can transform attachment.",
+      "career": "Time-out needed — reassess direction rather than force progress.",
+      "health": "Rest and recovery; benefit from changing perspective on illness.",
+      "spiritual": "Surrender opens new vision; spiritual insight comes through letting go.",
+      "advice": "Stop pushing. See the situation from another angle and allow transformation.",
+      "symbolism": "Inverted figure, halo — enlightened suspension, sacrifice for insight."
+    },
+    "XIII Death": {
+      "keywords": ["Endings","Transformation","Release","Rebirth"],
+      "upright": "Profound ending allowing transformation and new life; necessary clearing.",
+      "reversed": "Resistance to change, clinging, or prolonged transition pain.",
+      "love": "Old patterns end to make room for authentic connection; painful but freeing.",
+      "career": "A chapter closes — grief followed by new opportunity; adapt to transformation.",
+      "health": "Major lifestyle change improves long-term health; let go of harmful habits.",
+      "spiritual": "Deep inner death of ego narratives; rebirth into new awareness.",
+      "advice": "Accept endings as fertile soil; release what no longer serves.",
+      "symbolism": "Scythe, black figure — death as a doorway, inevitable regeneration."
+    },
+    "XIV Temperance": {
+      "keywords": ["Balance","Moderation","Integration","Healing"],
+      "upright": "Harmonious blending, patient alchemy, balance of opposites and steady healing.",
+      "reversed": "Imbalance, extremes, rushed fixes, or lack of moderation.",
+      "love": "Stable partnership through compromise and mutual healing.",
+      "career": "Integrative projects, diplomacy, effective long-term strategies.",
+      "health": "Holistic recovery through balanced routines and measured changes.",
+      "spiritual": "Inner alchemy — blend polarities for wholeness.",
+      "advice": "Moderate your approach; mix patience with steady effort.",
+      "symbolism": "Two cups, angel — pouring and harmonizing opposites."
+    },
+    "XV The Devil": {
+      "keywords": ["Attachment","Materialism","Shadow","Temptation"],
+      "upright": "Binding attachments, temptation, shadow patterns, and unconscious limitation.",
+      "reversed": "Breaking chains, liberation from addiction or toxic ties.",
+      "love": "Intense physical attraction possibly laced with codependency; examine bindings.",
+      "career": "Material obsession or ethical compromise may block growth.",
+      "health": "Addictions or unhealthy patterns; face the shadow with help.",
+      "spiritual": "Confront shadow work; liberation requires awareness.",
+      "advice": "Name your chains and take concrete steps toward freedom.",
+      "symbolism": "Chains, goat — base instincts and the prison of desire."
+    },
+    "XVI The Tower": {
+      "keywords": ["Upheaval","Breakthrough","Revelation","Release"],
+      "upright": "Sudden disruption that clears false structures; rapid awakening through crisis.",
+      "reversed": "Avoided collapse, prolonged suffering, or delayed breakthrough.",
+      "love": "Shocking revelations in relationships; collapse of illusions leads to truth.",
+      "career": "Unexpected change — restructure, job loss or revelation that frees you.",
+      "health": "Acute crisis prompts necessary change; emergency may force new path.",
+      "spiritual": "Breaking of egoic stories; sudden liberation follows pain.",
+      "advice": "Hold ground during the storm and rebuild with wiser foundations.",
+      "symbolism": "Lightning, falling tower — divine correction and radical clearing."
+    },
+    "XVII The Star": {
+      "keywords": ["Hope","Healing","Inspiration","Guidance"],
+      "upright": "Renewed hope, spiritual healing, clear guidance and creative inspiration.",
+      "reversed": "Loss of faith, delayed recovery, or need to refill your well.",
+      "love": "Gentle renewal in love; healing after turmoil.",
+      "career": "Inspired projects and supportive recognition; creative flow returns.",
+      "health": "Convalescence and gentle restoration; trust in recovery.",
+      "spiritual": "Restoration of faith and connection to higher guidance.",
+      "advice": "Allow yourself to be replenished and follow small, inspired steps.",
+      "symbolism": "Star, water, bowl — divine grace, nourishment, and guidance."
+    },
+    "XVIII The Moon": {
+      "keywords": ["Illusion","Dreams","Subconscious","Fear"],
+      "upright": "Deep subconscious activity, dreams, intuition — also confusion and hidden fears.",
+      "reversed": "Revelation of illusion, clearer perception, or facing buried fears.",
+      "love": "Emotional undercurrents and secret feelings; trust gut but verify.",
+      "career": "Hidden agendas or unclear information; avoid risky moves without clarity.",
+      "health": "Pay attention to sleep and mental health; dreams carry messages.",
+      "spiritual": "Explore shadow; dreamwork and intuition are potent now.",
+      "advice": "Notice patterns in dreams and feelings; don’t jump to conclusions.",
+      "symbolism": "Dog, wolf, moon — primal instincts, domestic vs wild nature, and the unknown."
+    },
+    "XIX The Sun": {
+      "keywords": ["Vitality","Success","Clarity","Joy"],
+      "upright": "Radiant success, clarity, vitality, warmth, and joyful expression.",
+      "reversed": "Temporary setback, pride, or delayed joy; inner light dimmed momentarily.",
+      "love": "Harmonious, joyful relationships; strong mutual warmth.",
+      "career": "Clear achievements, recognition, and fruitful results.",
+      "health": "Excellent vitality; recovery and robust energy.",
+      "spiritual": "Illumination and clarity in spiritual understanding.",
+      "advice": "Celebrate small wins and let your light brighten the world.",
+      "symbolism": "Sun, child, sunflowers — life, innocence, and abundant radiance."
+    },
+    "XX Judgment": {
+      "keywords": ["Awakening","Evaluation","Renewal","Accountability"],
+      "upright": "Calling to account, awakening, clear evaluation and a chance for renewal.",
+      "reversed": "Resistance to reckoning, denial, or delayed awakening.",
+      "love": "Reckoning in relationships — truth emerges that can heal or end patterns.",
+      "career": "Performance review, calling to a higher role or vocational awakening.",
+      "health": "Major health reassessment prompts important life changes.",
+      "spiritual": "Rebirth through honest self-evaluation and forgiveness.",
+      "advice": "Answer your call honestly — say yes to renewal and align with truth.",
+      "symbolism": "Trumpet, rising figures — resurrection themes and divine summons."
+    },
+    "XXI The World": {
+      "keywords": ["Completion","Integration","Achievement","Wholeness"],
+      "upright": "Completion of a cycle, deep integration, success, and harmonious alignment.",
+      "reversed": "Incomplete closure, postponed achievement, or reluctance to celebrate.",
+      "love": "A mature, fulfilled partnership or completion of a relational cycle.",
+      "career": "Project completion, recognition, and opening of new chapters.",
+      "health": "Holistic wellbeing and balance restored.",
+      "spiritual": "Sense of unity and embodiment of lessons learned.",
+      "advice": "Savor completion and prepare for the next cycle with gratitude.",
+      "symbolism": "Wreath, dancer — cosmic completion and joyful fulfillment."
+    },
+
+    "Ace of Wands": {
+      "keywords": ["Inspiration","Initiation","Creative spark"],
+      "upright": "A surge of creative energy, a new project idea, magnetic enthusiasm.",
+      "reversed": "Blocked creativity, delay in launch, or scattered energy.",
+      "love": "Flirtatious new spark or rekindling of passion.",
+      "career": "Start a creative venture; entrepreneurial impulse.",
+      "health": "Fresh energy for fitness; start an active routine.",
+      "spiritual": "Ignition of inner passion — begin new practices.",
+      "advice": "Act on the inspiration quickly; planting a seed matters now.",
+      "symbolism": "Sprouting wand — life force and the birth of intention."
+    },
+    "Two of Wands": {
+      "keywords": ["Planning","Vision","Choices"],
+      "upright": "Long-range planning, measured risk, visioning next steps with courage.",
+      "reversed": "Fear of expansion, stuck indecision, or poor planning.",
+      "love": "Discuss future plans with partner; align on direction.",
+      "career": "Strategic partnership and international or growth-focused opportunities.",
+      "health": "Plan a progressive fitness or recovery routine.",
+      "spiritual": "Expand perspective; take a panoramic view of your path.",
+      "advice": "Decide on direction with both courage and research.",
+      "symbolism": "Globe, two wands — world-minded planning and choice."
+    },
+    "Three of Wands": {
+      "keywords": ["Expansion","Progress","Broad horizons"],
+      "upright": "Early success from initiative; waiting for results and watching growth.",
+      "reversed": "Plans stalled or poor follow-through; reassess expectations.",
+      "love": "Long-distance or expanding relationship possibilities.",
+      "career": "Initial returns on investment; expand networks and scale.",
+      "health": "Progress visible in fitness or rehab.",
+      "spiritual": "Trust in the unfolding of your efforts.",
+      "advice": "Be patient — the seeds you planted now show outward results.",
+      "symbolism": "Ships on horizon — commerce, expansion, and waiting for return."
+    },
+    "Four of Wands": {
+      "keywords": ["Celebration","Home","Stability","Community"],
+      "upright": "Joyful celebration, harmonious home life, ceremonies and safe foundations.",
+      "reversed": "Delays in celebrations, instability at home, or missed milestones.",
+      "love": "Domestic happiness, engagement, marriage, or shared milestones.",
+      "career": "Team success, project completion and recognition.",
+      "health": "Comfort and recovery; home-based wellbeing.",
+      "spiritual": "Communal rituals and group practice support spiritual life.",
+      "advice": "Celebrate community wins and honor milestones.",
+      "symbolism": "Garlands, hall — festival energy and secure roots."
+    },
+    "Five of Wands": {
+      "keywords": ["Conflict","Competition","Testing","Chaos"],
+      "upright": "Healthy competition or minor conflict — testing skills and resilience.",
+      "reversed": "Escalating conflict, unresolved rivalry, or passive-aggressive dynamics.",
+      "love": "Tension or playful rivalry; set boundaries to avoid escalation.",
+      "career": "Office politics or competitive environment; clarify role.",
+      "health": "Stress-related tensions require relaxation techniques.",
+      "spiritual": "Inner conflict that invites honest sorting of priorities.",
+      "advice": "Pick your battles; use differences to sharpen strategy, not to wound.",
+      "symbolism": "Clashing staves — energetic friction and necessary testing."
+    },
+    "Six of Wands": {
+      "keywords": ["Victory","Recognition","Confidence"],
+      "upright": "Public recognition, leadership with praise, morale boosts and success.",
+      "reversed": "Empty praise, vanity, or delayed acknowledgment.",
+      "love": "Relationship pride and public acknowledgment of the bond.",
+      "career": "Promotion or public success; receive praise graciously.",
+      "health": "Boost in confidence supports rehabilitation.",
+      "spiritual": "Recognition for service; humility keeps success sweet.",
+      "advice": "Accept applause with grace and remember the team behind you.",
+      "symbolism": "Wreath, garland — triumph and communal praise."
+    },
+    "Seven of Wands": {
+      "keywords": ["Defense","Perseverance","Standing ground"],
+      "upright": "Hold your position against opposition; courage to defend ideals.",
+      "reversed": "Overwhelm, discouragement, or giving up prematurely.",
+      "love": "Defend boundaries in relationship; don't be bullied into compromise.",
+      "career": "Stand firm against competitors or naysayers.",
+      "health": "Maintain a disciplined health routine despite obstacles.",
+      "advice": "Protect your territory while remaining open to constructive feedback.",
+      "symbolism": "Uphill stance — uphill struggle requiring vigilance."
+    },
+    "Eight of Wands": {
+      "keywords": ["Speed","Movement","Flow","Communication"],
+      "upright": "Rapid progress, messages, travel, events moving swiftly into place.",
+      "reversed": "Delays, miscommunications, or friction slowing momentum.",
+      "love": "Quick developments or decisive communication in romance.",
+      "career": "Fast project rollout or incoming opportunities.",
+      "health": "Rapid improvement or sudden shifts in condition.",
+      "advice": "Prepare for fast change — secure logistics and clear communication.",
+      "symbolism": "Flying wands — swift action and accelerated motion."
+    },
+    "Nine of Wands": {
+      "keywords": ["Resilience","Courage","Persistence"],
+      "upright": "Worn but resilient; last stand before rest — perseverance despite fatigue.",
+      "reversed": "Burnout, defensiveness, or inability to continue without help.",
+      "love": "Wary partner recovering trust; protect fragile progress.",
+      "career": "Nearly finished with a tough cycle — hold steady.",
+      "health": "Guard against relapse; prioritize rest and support.",
+      "advice": "You are stronger than you think — seek support but keep going.",
+      "symbolism": "Bandaged figure — endurance and protective vigilance."
+    },
+    "Ten of Wands": {
+      "keywords": ["Burden","Overload","Completion"],
+      "upright": "Heavy responsibility, overloaded with tasks, nearing completion but exhausted.",
+      "reversed": "Relief through delegation or dropping unnecessary burdens.",
+      "love": "Feeling weighed down by relationship obligations; rebalance duties.",
+      "career": "Take stock; offload tasks to avoid burnout.",
+      "health": "Chronic stress signs — lighten your load and rest.",
+      "advice": "Share the load; completion is near but not at the cost of your health.",
+      "symbolism": "Burdensome load — responsibility accumulated to breaking point."
+    },
+    "Page of Wands": {
+      "keywords": ["Scout","Enthusiasm","New ideas"],
+      "upright": "Curiosity, messages of inspiration, youthful creative energy.",
+      "reversed": "Immaturity, scattered ideas, or lack of follow-through.",
+      "advice": "Explore without overcommitting; test ideas in small scale.",
+      "symbolism": "Young messenger — spark of creative exploration."
+    },
+    "Knight of Wands": {
+      "keywords": ["Boldness","Adventure","Risk-taking"],
+      "upright": "Impulsive drive, daring movement, charismatic action toward goals.",
+      "reversed": "Reckless haste, broken promises, or lost direction.",
+      "advice": "Channel fiery energy into structured action for sustainable results.",
+      "symbolism": "Mounted knight — energetic pursuit and bold adventure."
+    },
+    "Queen of Wands": {
+      "keywords": ["Charisma","Passion","Warmth"],
+      "upright": "Confident, magnetic leadership; creative warmth and independent spirit.",
+      "reversed": "Jealousy, temper, or attention-seeking behavior.",
+      "advice": "Lead with warmth and honest magnetism, not with control.",
+      "symbolism": "Throne and sunflower — radiant confidence and creative leadership."
+    },
+    "King of Wands": {
+      "keywords": ["Visionary","Authority","Entrepreneurship"],
+      "upright": "Bold visionary leadership, entrepreneurial mastery, decisive action.",
+      "reversed": "Domineering leadership or burn-out from overwork.",
+      "advice": "Use your vision to empower others, not to dominate.",
+      "symbolism": "Crown, salamander — authoritative creative power."
+    },
+
+    "Ace of Cups": {
+      "keywords": ["Love","Emotion","New feelings"],
+      "upright": "Overflowing emotion, new love, spiritual blessing and emotional opening.",
+      "reversed": "Blocked feelings, closed heart, or delayed emotional expression.",
+      "advice": "Open gently and allow feelings to emerge without forcing them.",
+      "symbolism": "Pouring cup — overflowing heart and receptive love."
+    },
+    "Two of Cups": {
+      "keywords": ["Union","Mutual attraction","Balance"],
+      "upright": "Reciprocal love, partnership harmony and mutual healing.",
+      "reversed": "Imbalance, miscommunication, or unreciprocated feelings.",
+      "advice": "Seek balanced exchange and honest emotional dialogue.",
+      "symbolism": "Cups exchanged — mutual bond and shared heart."
+    },
+    "Three of Cups": {
+      "keywords": ["Celebration","Friendship","Community"],
+      "upright": "Joyful gathering, social support, creative collaboration and emotional sharing.",
+      "reversed": "Excess, gossip, or superficial social ties.",
+      "advice": "Celebrate sincerely but avoid overindulgence.",
+      "symbolism": "Dancing figures — communal joy and creative union."
+    },
+    "Four of Cups": {
+      "keywords": ["Apathy","Contemplation","Missed opportunity"],
+      "upright": "Withdrawal, contemplation, potential offers overlooked due to boredom or discontent.",
+      "reversed": "Renewed interest, acceptance of new offers, or emerging clarity.",
+      "advice": "Awaken to small gifts; shift perspective to see new options.",
+      "symbolism": "Figure under tree — inward focus and missed cup."
+    },
+    "Five of Cups": {
+      "keywords": ["Loss","Grief","Regret"],
+      "upright": "Mourning what’s lost, focus on negative over what remains; grief process.",
+      "reversed": "Acceptance, healing, beginning to see what remains.",
+      "advice": "Honor loss but notice the cups still upright; allow healing.",
+      "symbolism": "Spilt cups — sorrow, and the chance to recover what's left."
+    },
+    "Six of Cups": {
+      "keywords": ["Nostalgia","Innocence","Reunion"],
+      "upright": "Sweet memories, reconnection with past joys, childlike generosity.",
+      "reversed": "Stuck in the past or unhealthy idealization of earlier times.",
+      "advice": "Enjoy gentle reconnection but keep feet in the present.",
+      "symbolism": "Children and flowers — innocence and heartfelt reunion."
+    },
+    "Seven of Cups": {
+      "keywords": ["Choices","Illusion","Temptation"],
+      "upright": "Many options with illusions; choose with discernment, not fantasy.",
+      "reversed": "Clarity emerging; choices narrowing or consequences realized.",
+      "advice": "Prioritize what aligns with real values, not mere glamour.",
+      "symbolism": "Cups with visions — seductive possibilities requiring discernment."
+    },
+    "Eight of Cups": {
+      "keywords": ["Departure","Seeking","Abandonment"],
+      "upright": "Walking away from what no longer satisfies; spiritual quest and emotional pruning.",
+      "reversed": "Fear of leaving, return to old patterns, or stalled journey.",
+      "advice": "Courageously follow the call for deeper meaning.",
+      "symbolism": "Figure leaving cups — quest for greater truth beyond comfort."
+    },
+    "Nine of Cups": {
+      "keywords": ["Satisfaction","Gratitude","Wish fulfillment"],
+      "upright": "Emotional contentment, wished-for outcomes, and genuine pleasure.",
+      "reversed": "Complacency, shallow satisfaction, or unmet desires despite appearances.",
+      "advice": "Taste gratitude and align wants with inner values.",
+      "symbolism": "Cups displayed — plenty and heartfelt satisfaction."
+    },
+    "Ten of Cups": {
+      "keywords": ["Harmony","Family","Fulfillment"],
+      "upright": "Emotional harmony, family blessings, lasting contentment and shared joy.",
+      "reversed": "Family tension, unrealized ideal, or superficial harmony.",
+      "advice": "Invest in relationships with presence and honest care.",
+      "symbolism": "Rainbow over home — domestic bliss and emotional completion."
+    },
+    "Page of Cups": {
+      "keywords": ["Message","Sensitivity","Dreams"],
+      "upright": "Tender message, creative inspiration, new emotional expression.",
+      "reversed": "Immature feelings or creative block; unrealistic expectations.",
+      "advice": "Receive messages with openness and gentle curiosity.",
+      "symbolism": "Young messenger — soft-hearted beginnings."
+    },
+    "Knight of Cups": {
+      "keywords": ["Romance","Invitation","Charm"],
+      "upright": "Romantic proposal, artistic invitation, idealistic pursuit of love.",
+      "reversed": "Fickle promises, moodiness, or unrealistic romanticism.",
+      "advice": "Match poetic gestures with consistent action.",
+      "symbolism": "Mounted knight with cup — quest for heart’s desire."
+    },
+    "Queen of Cups": {
+      "keywords": ["Compassion","Empathy","Emotional depth"],
+      "upright": "Nurturing emotional wisdom, empathy and deep intuitive care.",
+      "reversed": "Over-sensitivity, emotional enmeshment, or moodiness.",
+      "advice": "Care deeply but maintain healthy boundaries.",
+      "symbolism": "Calm throne and cup — emotional mastery and compassionate presence."
+    },
+    "King of Cups": {
+      "keywords": ["Emotional balance","Diplomacy","Maturity"],
+      "upright": "Compassionate leadership, controlled emotion, wise counsel and steady support.",
+      "reversed": "Emotional manipulation or suppressed feelings.",
+      "advice": "Lead from calm heart and stable presence.",
+      "symbolism": "Crown and cup — mastery of feeling with steady authority."
+    },
+
+    "Ace of Swords": {
+      "keywords": ["Clarity","Breakthrough","Truth"],
+      "upright": "Mental clarity, decisive truth, breakthrough ideas and decisive action.",
+      "reversed": "Confusion, misinformation, or harsh words causing harm.",
+      "advice": "Speak truth kindly and cut through confusion with clarity.",
+      "symbolism": "Crowned sword — cutting to truth and mental breakthrough."
+    },
+    "Two of Swords": {
+      "keywords": ["Dilemma","Stalemate","Choice"],
+      "upright": "Blocked decision, balanced tension, need for emotional-objective integration.",
+      "reversed": "Decision made or avoidance breaking; truth may surface.",
+      "advice": "Unblindfold yourself gently and weigh facts with feeling.",
+      "symbolism": "Crossed swords — tension requiring honest choice."
+    },
+    "Three of Swords": {
+      "keywords": ["Heartbreak","Sorrow","Release"],
+      "upright": "Painful truth, heartbreak, sorrow that demands processing and release.",
+      "reversed": "Healing from grief, delayed sorrow, or avoidance of pain.",
+      "advice": "Allow sorrow to move through you to make space for healing.",
+      "symbolism": "Pierced heart — painful clarity and necessary release."
+    },
+    "Four of Swords": {
+      "keywords": ["Rest","Recovery","Contemplation"],
+      "upright": "Rest and recuperation; step back to heal and integrate experience.",
+      "reversed": "Restlessness or refusal to rest despite need for recovery.",
+      "advice": "Take intentional pause; recovery is strategic, not passive.",
+      "symbolism": "Tomb and sword — enforced rest and contemplative healing."
+    },
+    "Five of Swords": {
+      "keywords": ["Conflict","Rules","Pyrrhic victory"],
+      "upright": "Toxic conflict, winning at cost, or moral compromise in disputes.",
+      "reversed": "Regret, reconciliation or realizing the cost of victory.",
+      "advice": "Choose integrity over hollow wins; repair where possible.",
+      "symbolism": "Discarded swords — conflict aftermath and ethical price."
+    },
+    "Six of Swords": {
+      "keywords": ["Transition","Passage","Moving on"],
+      "upright": "Gentle transition away from difficulty toward calmer waters and recovery.",
+      "reversed": "Stalled transition or avoidance of necessary movement.",
+      "advice": "Allow departure to bring healing; practical steps ease passage.",
+      "symbolism": "Boat on water — leaving turbulence for steadier ground."
+    },
+    "Seven of Swords": {
+      "keywords": ["Strategy","Deception","Stealth"],
+      "upright": "Clever strategy, stealthy action, or questionable ethics — use discernment.",
+      "reversed": "Exposure of deceit or being caught; reassess tactics.",
+      "advice": "Be honest in your strategy and accept responsibility for outcomes.",
+      "symbolism": "Figure slipping away with swords — cunning and moral questions."
+    },
+    "Eight of Swords": {
+      "keywords": ["Restriction","Limitation","Self-imposed"],
+      "upright": "Feeling trapped by circumstance or thought patterns that can be released.",
+      "reversed": "Emerging clarity and removal of mental barriers.",
+      "advice": "Challenge internal narratives; small choices open large doors.",
+      "symbolism": "Bound figure — mental imprisonment and the path to freedom."
+    },
+    "Nine of Swords": {
+      "keywords": ["Anxiety","Nightmares","Regret"],
+      "upright": "Mental anguish, sleepless worry and burdens of conscience.",
+      "reversed": "Beginning of healing from worry or intensified rumination needing support.",
+      "advice": "Share fears and seek practical steps to reduce anxiety.",
+      "symbolism": "Figure in bed — night terror and the need for compassionate action."
+    },
+    "Ten of Swords": {
+      "keywords": ["End","Rock bottom","Release"],
+      "upright": "Complete collapse of a painful cycle — low point often followed by inevitable new dawn.",
+      "reversed": "Slow recovery or resistance to final closure.",
+      "advice": "Allow the ending; rebuild from the ground with new wisdom.",
+      "symbolism": "Swords in back — dramatic end and irreversible turning point."
+    },
+    "Page of Swords": {
+      "keywords": ["Curiosity","Alertness","Youthful mind"],
+      "upright": "Bright curiosity, alert inquiry, quick mind and investigative impulses.",
+      "reversed": "Gossipy or reactive communication; immature debate.",
+      "advice": "Channel curiosity into disciplined learning and respectful dialogue.",
+      "symbolism": "Youth with sword — nimble intellect and investigative spark."
+    },
+    "Knight of Swords": {
+      "keywords": ["Charge","Opinionated","Swift action"],
+      "upright": "Rapid push forward, intellectual courage, outspoken action — sometimes reckless.",
+      "reversed": "Impulsive ranting or cutting words that injure.",
+      "advice": "Temper speed with clarity to avoid collateral damage.",
+      "symbolism": "Mounted knight with sword — swift intellectual force."
+    },
+    "Queen of Swords": {
+      "keywords": ["Clarity","Independence","Honesty"],
+      "upright": "Clear discernment, independent mind, honest communication and mature perspective.",
+      "reversed": "Bitter detachment or coldness in communication.",
+      "advice": "Speak with clarity but keep compassion as a guide.",
+      "symbolism": "Throne and sword — mental sovereignty and honest judgment."
+    },
+    "King of Swords": {
+      "keywords": ["Authority","Justice","Strategic mind"],
+      "upright": "Strategic intellect, fair authority, ethical clarity and decisive counsel.",
+      "reversed": "Abusive rationality or use of logic to dominate rather than heal.",
+      "advice": "Lead with reason grounded in moral integrity.",
+      "symbolism": "Regal figure with sword — rational authority and legal mind."
+    },
+
+    "Ace of Pentacles": {
+      "keywords": ["Opportunity","Material","Seed money"],
+      "upright": "New material or financial opportunity, grounded potential for prosperity.",
+      "reversed": "Missed chance, shaky foundation, or impractical offers.",
+      "advice": "Plant this opportunity wisely with planning and good partners.",
+      "symbolism": "Pentacle sprouting — seed of material abundance."
+    },
+    "Two of Pentacles": {
+      "keywords": ["Balance","Juggling","Adaptability"],
+      "upright": "Managing multiple priorities with flexibility; financial ups and downs balanced by adaptation.",
+      "reversed": "Overwhelm, dropped tasks, or poor time/resource management.",
+      "advice": "Prioritize and simplify until systems stabilize.",
+      "symbolism": "Infinity ribbon — rhythmic juggling and adaptability."
+    },
+    "Three of Pentacles": {
+      "keywords": ["Collaboration","Craft","Recognition"],
+      "upright": "Skilled teamwork, craftsmanship acknowledged and fruitful collaborations.",
+      "reversed": "Poor coordination or undervalued contribution.",
+      "advice": "Invest in skillful cooperation and clear communication.",
+      "symbolism": "Builders and plans — craftsmanship and shared mastery."
+    },
+    "Four of Pentacles": {
+      "keywords": ["Conservation","Control","Security"],
+      "upright": "Guarded resources, desire for security, and holding on tightly.",
+      "reversed": "Greed, financial insecurity, or release of control when needed.",
+      "advice": "Balance saving with generosity to avoid stagnation.",
+      "symbolism": "Clutched pentacles — desire to protect possessions and sense of self."
+    },
+    "Five of Pentacles": {
+      "keywords": ["Lack","Hardship","Exclusion"],
+      "upright": "Material or health hardship, feeling excluded or unsupported in crisis.",
+      "reversed": "Beginning recovery or reaching for help; improving conditions.",
+      "advice": "Seek aid and community; vulnerability invites support.",
+      "symbolism": "Two figures in snow — cold hardship and the path toward shelter."
+    },
+    "Six of Pentacles": {
+      "keywords": ["Giving","Receiving","Charity"],
+      "upright": "Generosity, fair exchange, philanthropic support and balanced sharing.",
+      "reversed": "Strings attached generosity or unequal power dynamics.",
+      "advice": "Give and receive with dignity; watch for hidden obligations.",
+      "symbolism": "Scales and coins — equitable distribution and mutual aid."
+    },
+    "Seven of Pentacles": {
+      "keywords": ["Assessment","Patience","Long-term"],
+      "upright": "Pause to evaluate growth, long-term planting and patient investment.",
+      "reversed": "Impatience, premature abandonment, or misplaced effort.",
+      "advice": "Wait for harvest; adjust strategy rather than abandon commitment.",
+      "symbolism": "Gardener leaning on staff — patient cultivation and review."
+    },
+    "Eight of Pentacles": {
+      "keywords": ["Apprenticeship","Skill","Diligence"],
+      "upright": "Mastery through practice, steady progress, attention to craft and detail.",
+      "reversed": "Monotony or cutting corners harm long-term skill.",
+      "advice": "Practice with humility and sharpen your craft daily.",
+      "symbolism": "Craftsman at bench — devotion to work and improvement."
+    },
+    "Nine of Pentacles": {
+      "keywords": ["Independence","Luxury","Self-sufficiency"],
+      "upright": "Comfort through earned success, refined independence and enjoyment of fruits.",
+      "reversed": "Superficial luxury or isolation from others for security’s sake.",
+      "advice": "Enjoy your harvest but remember generosity and community.",
+      "symbolism": "Vineyard and falcon — cultivated abundance and self-mastery."
+    },
+    "Ten of Pentacles": {
+      "keywords": ["Legacy","Family wealth","Stability"],
+      "upright": "Material legacy, family stability, long-term prosperity and inheritance.",
+      "reversed": "Family dispute over resources or instability in legacy plans.",
+      "advice": "Plan legacy with clarity and include emotional inheritance as well.",
+      "symbolism": "Multi-generational scene — heritage, stability, and concrete security."
+    },
+    "Page of Pentacles": {
+      "keywords": ["Opportunity","Study","Practical news"],
+      "upright": "Practical education, study offers, and seed-level material opportunity.",
+      "reversed": "Scattered focus or lack of follow-through on study plans.",
+      "advice": "Start small and build reliable habits around learning.",
+      "symbolism": "Young student with pentacle — grounded curiosity and potential."
+    },
+    "Knight of Pentacles": {
+      "keywords": ["Reliability","Steadfast","Routine"],
+      "upright": "Methodical progress, reliable work ethic, and steady financial moves.",
+      "reversed": "Stubbornness, overly cautious behavior, or slow inertia.",
+      "advice": "Keep steady but be willing to adapt when necessary.",
+      "symbolism": "Mounted steady knight — slow, dependable perseverance."
+    },
+    "Queen of Pentacles": {
+      "keywords": ["Nurturing","Practicality","Comfort"],
+      "upright": "Grounded provider, practical nurturing, and wise household management.",
+      "reversed": "Neglect of self or overfocus on material concerns.",
+      "advice": "Balance care for others with care for yourself and your practical needs.",
+      "symbolism": "Throne and pentacle — maternal practicality and abundance."
+    },
+    "King of Pentacles": {
+      "keywords": ["Authority","Wealth","Security"],
+      "upright": "Prosperous leadership, wise stewardship of resources and practical authority.",
+      "reversed": "Greed, misuse of resources, or brittle control.",
+      "advice": "Lead with service and preserve long-term integrity of assets.",
+      "symbolism": "Regal figure with pentacle — mastery of material realm."
+    }
+  }
+}
